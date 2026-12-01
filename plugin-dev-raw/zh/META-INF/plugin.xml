@@ -1,7 +1,7 @@
 <idea-plugin allow-bundled-update="true">
  <id>com.intellij.zh-tw</id>
- <version>253.28294.251</version>
- <idea-version since-build="253.28294.251"/>
+ <version>262.9437.145</version>
+ <idea-version since-build="262.9437.145"/>
  <name>Chinese (Traditional) Language Pack / 繁體中文語言包</name>
  <vendor url="https://github.com/bluelovers/idea-l10n-zht">bluelovers</vendor>
  <category>Language Pack</category>
@@ -17,7 +17,7 @@
 <li>install from <a href="https://plugins.jetbrains.com/plugin/18365-chinese-traditional-language-pack-----">jetbrains:com.intellij.zh-tw</a> or <a href="https://plugins.jetbrains.com/plugin/18574-chinese-traditional-language-pack-----">jetbrains:sc.plugin.com.intellij.zh-tw</a></li>
 </ul>
 <blockquote>
-<p>注意：請先移除或禁用<a href="https://plugins.jetbrains.com/plugin/13710-chinese-simplified-language-pack----">官方簡體中文語言包</a></p>
+<p>注意：在新版中已支援與官方簡體中文語言包共存，可從系統介面內選擇語言，無須刻意禁用語言包。若使用舊版則請先移除或禁用<a href="https://plugins.jetbrains.com/plugin/13710-chinese-simplified-language-pack----">官方簡體中文語言包</a></p>
 </blockquote>
 <h3>其他發行版</h3>
 <ul>
@@ -25,7 +25,7 @@
 <p><a href="https://github.com/bluelovers/idea-l10n-zht/tags">GitHub Tags</a></p>
 </li>
 <li>
-<p>或執行 <code>yarn run plugin:series:build</code> 即可以最新版的打包程式來自行選擇要打包哪一個版本系列</p>
+<p>或執行 <code>pnpm run plugin:series:build</code> 即可以最新版的打包程式來自行選擇要打包哪一個版本系列</p>
 </li>
 </ul>
 <p><img src="https://raw.githubusercontent.com/bluelovers/idea-l10n-zht/master/docs/img-001.png" alt="img-001.png" /></p>
@@ -33,13 +33,14 @@
 <h2>dev</h2>
 <ol>
 <li>
-<p>執行 <code>yarn run ci:git:config</code></p>
+<p>執行 <code>pnpm run ci:git:config</code></p>
 </li>
 <li>
 <p>請額外自行安裝 typescript@next jest ts-jest ts-node ynpx lerna yarn-tool<br />
-或執行 <code>yarn run ci:install</code></p>
+或執行 <code>pnpm run ci:install</code></p>
 </li>
 </ol>
+<p>執行 <code>pnpm run plugin:build</code> 可以自動進行打包與簡易測試，打包後檔案會在 <code>plugin-dev-out</code></p>
 <h3>與官方簡體版差異</h3>
 <ul>
 <li>以分詞系統與轉繁來基於官方簡體版自動打包製作</li>

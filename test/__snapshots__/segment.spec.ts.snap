@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+// Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`segment 代碼 - 檔案和代碼模板 1`] = `"檔案和程式碼模板"`;
 
@@ -40,7 +40,7 @@ exports[`segment 字符串 - 在活動編輯器中尋找字符串 1`] = `"在活
 
 exports[`segment 宏 - 无法解析宏 ''{1}'' 的形参 ''{0}'' 1`] = `"無法解析巨集 ''{1}'' 的參數 ''{0}''"`;
 
-exports[`segment 宏 - 查看、更改、录制、播放宏 1`] = `"檢視、更改、錄製、執行巨集"`;
+exports[`segment 宏 - 查看、更改、录制、播放宏 1`] = `"檢視、變更、錄製、執行巨集"`;
 
 exports[`segment 導入 - 選擇靜態可導入類 1`] = `"選擇靜態可匯入類"`;
 
@@ -220,7 +220,7 @@ exports[`should include 呼叫 - extension.point.analyzer.reason.call.not.loop.v
 
 exports[`should include 呼叫 - js.convert.parameters.to.object.non.call.usage.will.not.be.updated=不更新非调用用法 1`] = `"js.convert.parameters.to.object.non.call.usage.will.not.be.updated=不更新非呼叫用法"`;
 
-exports[`should include 執行巨集 - 查看、更改、录制、播放宏 1`] = `"檢視、更改、錄製、執行巨集"`;
+exports[`should include 執行巨集 - 查看、更改、录制、播放宏 1`] = `"檢視、變更、錄製、執行巨集"`;
 
 exports[`should include 執行緒 - 框架不可用于未挂起的缐程 1`] = `"框架不可用於未掛起的執行緒"`;
 
@@ -381,6 +381,8 @@ exports[`should include 註 - permission.dialog.call.unavailable=注: 當前的 
 
 exports[`should include 註 - 将注解放置到单独的 1`] = `"將註解放置到單獨的"`;
 
+exports[`should include 變更 - action.GitLab.Merge.Request.Timeline.ShowEvents.description=显示数据更改事件，如状态或被指派者更改 1`] = `"action.GitLab.Merge.Request.Timeline.ShowEvents.description=顯示資料變更事件，如狀態或被指派者變更"`;
+
 exports[`should include 資源根 - action.Groovy.CheckResources.Rebuild.description=为资源根中的所有 Groovy 文件运行编译器，以检查编译问题 1`] = `"action.Groovy.CheckResources.Rebuild.description=為資源根中的所有 Groovy 檔案執行編譯器，以檢查編譯問題"`;
 
 exports[`should include 資源根 - icon.modules.testResourcesRoot.tooltip=测试资源根 1`] = `"icon.modules.testResourcesRoot.tooltip=測試資源根"`;
@@ -429,6 +431,10 @@ exports[`should include 重設 - action.reset.font.size=重置为 {0}pt 1`] = `"
 
 exports[`should include 開啟 - action.Android.DeviceExplorer.Help.text=打开设备资源管理器帮助 1`] = `"action.Android.DeviceExplorer.Help.text=開啟裝置資源管理器幫助"`;
 
+exports[`should include 開始使用 - action.OnlineDocAction.text=入门指南(_G) 1`] = `"action.OnlineDocAction.text=開始使用(_G)"`;
+
+exports[`should include 開始使用 - action.WelcomeScreen.Quickstart.AppCode.text=快速入门指南 1`] = `"action.WelcomeScreen.Quickstart.AppCode.text=快速開始使用"`;
+
 exports[`should include 頁面 - 打开文件或项目。您也可以通过拖放到欢迎屏幕来打开项目或编辑文件。 1`] = `"開啟檔案或專案。您也可以通過拖放到歡迎頁面來開啟專案或編輯檔案。"`;
 
 exports[`should include 頁面 - 显示初始屏幕 1`] = `"顯示初始頁面"`;
@@ -442,3 +448,5 @@ exports[`should include 顯示 - 顯示屏幕外圖像 1`] = `"顯示螢幕外�
 exports[`should include 駝峰式命名 - <option name="切换骆驼拼写法" path="ActionManager" hit="切换骆驼拼写法/蛇形拼写法" /> 1`] = `"<option name="切換駝峰式命名法" path="ActionManager" hit="切換駝峰式命名法/蛇形命名法" />"`;
 
 exports[`should include 高階語言 - advanced.language.feature=高级语言功能: {0} 1`] = `"advanced.language.feature=高階語言功能: {0}"`;
+
+exports[`should not include 新增新 - android.project.system.gradle.action.new.module.description=添加新模块 1`] = `"android.project.system.gradle.action.new.module.description=新增模組"`;

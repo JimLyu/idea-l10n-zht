@@ -507,6 +507,21 @@ describe(`should include`, () => {
 			`二元运算符合并由逗号分隔的条件`
 		],
 
+		[
+			`開始使用`,
+			`action.OnlineDocAction.text=入门指南(_G)`
+		],
+
+		[
+			`開始使用`,
+			`action.WelcomeScreen.Quickstart.AppCode.text=快速入门指南`
+		],
+
+		[
+			`變更`,
+			`action.GitLab.Merge.Request.Timeline.ShowEvents.description=显示数据更改事件，如状态或被指派者更改`
+		],
+
 	]).sort((a, b) => {
 		return _comp(a[0], b[0])
 	}).forEach(text => {
@@ -519,6 +534,36 @@ describe(`should include`, () => {
 			assertTestExpected(expected);
 
 			lazyMatchSynonym001(actual, expected);
+			//expect(actual).toContain(text[0])
+			expect(actual).toMatchSnapshot();
+
+		});
+
+	});
+
+})
+
+describe(`should not include`, () => {
+
+	(<ITestList>[
+
+		[
+			'新增新',
+			'android.project.system.gradle.action.new.module.description=添加新模块',
+		],
+
+	]).sort((a, b) => {
+		return _comp(a[0], b[0])
+	}).forEach(text => {
+
+		test(_handleTitles(text), async () => {
+			const expected = [text[0]].flat();
+
+			let actual = await processIdeaSegmentText(text[1]);
+
+			assertTestExpected(expected);
+
+			lazyMatchSynonym001Not(actual, expected);
 			//expect(actual).toContain(text[0])
 			expect(actual).toMatchSnapshot();
 
